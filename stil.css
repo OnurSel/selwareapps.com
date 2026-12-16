@@ -280,6 +280,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--odak);outline-offse
 .hk-demo{display:inline-block;margin-right:16px;font-weight:700}
 .uyg-demo{margin:34px 0 8px;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 18px 50px rgba(0,0,0,.22);max-width:760px}
 .uyg-demo video{display:block;width:100%;height:auto}
+.uyg-tanitim{margin:30px 0 10px;max-width:440px;scroll-margin-top:90px}
+.uyg-tanitim h2{font-size:20px;margin:0 0 12px}
+.uyg-tanitim video{display:block;width:100%;height:auto;border-radius:18px;border:1px solid rgba(0,0,0,.15);box-shadow:0 18px 50px rgba(0,0,0,.22);background:#1b1530}
 @media (max-width:920px){.hk-kart.genis .hk-video video{height:auto}}
 
 .cv-kap{padding-top:28px;padding-bottom:40px}
