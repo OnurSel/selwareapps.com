@@ -1,0 +1,40 @@
+:root{--ana:#1C5E45;--koyu:#144532;--altin:#C6A02B;--krem:#EEE4C6;--zemin:#F7F3EC;--yazi:#171D1A;--soluk:#5C6660;--cizgi:#CBD5CF}
+*{box-sizing:border-box;margin:0}
+body{background:var(--zemin);color:var(--yazi);font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+main{max-width:560px;margin:0 auto;padding:16px 16px 48px}
+.ust{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:14px}
+.ust img{width:40px;height:40px;border-radius:10px}
+.ozet{background:linear-gradient(135deg,var(--ana),var(--koyu));color:#fff;border-radius:22px;padding:18px;margin-bottom:14px}
+h1{font-size:24px;line-height:1.2;overflow-wrap:anywhere}
+.ozet p{opacity:.9;font-size:16px;margin-top:4px;overflow-wrap:anywhere}
+.sayi{display:flex;text-align:center;margin:14px 0 8px}
+.sayi div{flex:1;font-size:15px}
+.sayi div+div{border-inline-start:1px solid #ffffff40}
+.sayi b{display:block;font-size:30px;line-height:1.2}
+.bitti{background:var(--krem);border:2px solid var(--altin);border-radius:22px;padding:18px;text-align:center;margin-bottom:14px}
+.bitti b{font-size:22px;display:block;margin-bottom:6px}
+.yonerge{font-weight:700;margin:16px 2px 10px}
+.izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:8px}
+button,.dugme{font:inherit;font-weight:700;cursor:pointer;border-radius:28px;min-height:54px;padding:10px 18px;border:1.5px solid var(--ana);background:none;color:var(--ana);width:100%;text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center}
+.dolu{background:var(--ana);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--altin);outline-offset:2px}
+.cuz{display:block;min-height:82px;padding:8px 4px;border-radius:16px;border-color:var(--cizgi);color:var(--yazi);overflow:hidden}
+.cuz b{display:block;font-size:24px;line-height:1.2}
+.cuz span{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ana)}
+.cuz.alindi{background:var(--krem)}.cuz.alindi span{color:var(--yazi)}
+.cuz.okundu{background:var(--ana);color:#fff}.cuz.okundu span{color:#fff}
+.cuz.benim{border:3px solid var(--altin)}
+.not{color:var(--soluk);font-size:15px;margin:14px 2px}
+.indir{background:#fff;border:1px solid var(--cizgi);border-radius:20px;padding:16px;margin-top:20px}
+.indir p{margin-bottom:12px;font-weight:600}
+.indir .dugme+.dugme{margin-top:10px}
+dialog{border:0;border-radius:22px;padding:20px;width:min(420px,calc(100vw - 32px));margin:auto;color:var(--yazi);background:#fff}
+dialog::backdrop{background:#0008}
+dialog h2{font-size:21px;margin-bottom:12px;overflow-wrap:anywhere}
+dialog button{margin-top:10px}
+input{font:inherit;width:100%;padding:14px;border:1.5px solid var(--soluk);border-radius:12px;margin-top:6px}
+#onay{position:fixed;inset-inline:16px;bottom:20px;max-width:528px;margin:0 auto;background:var(--koyu);color:#fff;border-radius:14px;padding:14px 16px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}
+#onay.acik{opacity:1}#onay.hata{background:#A3261B}
+.bekle{text-align:center;padding:60px 10px;color:var(--soluk)}
+footer{margin-top:26px;text-align:center;font-size:15px}footer a{color:var(--soluk)}
